@@ -1,1 +1,25 @@
-Howto
+### Add Spoton to mIRC folder  
+1. First download SpotiSay from Releases. Extract the archive.
+2. If you don't have mIRC open. Please open it now.
+3. Write and run following code in mIRC: //noop $sfile($mircdir)
+4. Copy spoton.dll and paste inside the opened folder.
+
+### Write out current song to yourself (Debug)  
+//echo -a $dll(spoton.dll,announce,0)  
+
+### Response from announce
+0 = Spotify is not running.  
+1 = Spotify is paused.  
+Artist - Title = Spotify is running.  
+
+### A script to make a Now Playing with Spoton
+```mirc
+alias np {
+  %np = $dll(spoton.dll,announce,0)
+  if (%np == 0) echo -a Spotify is not running
+  else if (%np == 1) echo -a Spotify is paused
+  else {
+    say Spotify > %np
+  }
+}
+```
