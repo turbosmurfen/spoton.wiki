@@ -1,5 +1,5 @@
 ### Add Spoton to mIRC folder  
-1. First download SpotiSay from Releases. Extract the archive.
+1. First download spoton from Releases. Extract the archive.
 2. If you don't have mIRC open. Please open it now.
 3. Write and run following code in mIRC: //noop $sfile($mircdir)
 4. Copy spoton.dll and paste inside the opened folder.
