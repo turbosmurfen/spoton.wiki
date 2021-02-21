@@ -10,14 +10,16 @@
 ### Response from announce
 0 = Spotify is not running.  
 1 = Spotify is paused.  
+2 = Spotify doesn't contain any title.
 Artist - Title = Spotify is running.  
 
 ### A script to make a Now Playing with Spoton
 ```mirc
 alias np {
   %np = $dll(spoton.dll,announce,0)
-  if (%np == 0) echo -a Spotify is not running
-  else if (%np == 1) echo -a Spotify is paused
+  if (%np == 0) echo -a Spotify is not running.
+  else if (%np == 1) echo -a Spotify is paused.
+  else if (%np == 2) echo -a Spotify can't grab song.
   else {
     say Spotify > %np
   }
