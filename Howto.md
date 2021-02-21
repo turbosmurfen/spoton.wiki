@@ -15,6 +15,7 @@
 Artist - Title = Spotify is running.  
 
 ### A script to make a Now Playing with Spoton
+Please look so spoton alias np is not triggered by other scripts.  
 ```mirc
 alias np {
   var %np = $dll(spoton.dll,announce,0)
@@ -23,7 +24,7 @@ alias np {
   else if (%np == 2) echo -a Spotify doesn't contain a song.
   else if (%np == 3) echo -a Spotify is playing Advertisement.
   else {
-    echo -a Spotify > %np
+    say Spotify > %np
   }
 }
 ```
