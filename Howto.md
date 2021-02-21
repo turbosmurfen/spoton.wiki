@@ -10,8 +10,8 @@
 ### Response from announce
 0 = Spotify is not running.  
 1 = Spotify is paused.  
-2 = Spotify doesn't contain any title.
-3 = Spotify is playing Advertisement.
+2 = Spotify doesn't contain any title.  
+3 = Spotify is playing Advertisement.  
 Artist - Title = Spotify is running.  
 
 ### A script to make a Now Playing with Spoton
