@@ -28,7 +28,7 @@ Artist - Title = Spotify is running.
 Please look so spoton alias **snp** is not triggered by other scripts.  
 ```mirc
 alias snp {
-  var %np = $dll(spoton.dll,announce,0)
+  var %np $dll(spoton.dll,announce,0)
   if (%np == 0) echo -a Spotify is not running.
   else if (%np == 1) echo -a Spotify is paused.
   else if (%np == 2) echo -a Spotify is playing Advertisement.
