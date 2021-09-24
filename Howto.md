@@ -25,7 +25,10 @@ Artist - Title = Spotify is running.
 ```  
 
 ### A script to make a Now Playing with Spoton
-Please look so spoton alias **snp** is not triggered by other scripts.  
+Please look so spoton alias **snp** is not triggered by other scripts. 
+   
+To add this script to mIRC. Click on **Script Editor**, Select Remote. Click on File > New.  
+Copy the code below and paste inside the new Script file and save. Now you can use /snp in any channel or private messages.  
 ```mirc
 alias snp {
   var %np $dll(spoton.dll,announce,0)
