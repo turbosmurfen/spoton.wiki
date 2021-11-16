@@ -1,7 +1,7 @@
 ### First Step
 1. You need to install **Microsoft Visual C++ Redistributable 2019** to use Spoton.
 
-### Add Spoton to mIRC for Windows vista, 7
+### Add Spoton to mIRC for XP, Windows vista, 7
 1. First download spoton from [Releases](https://github.com/turbosmurfen/spoton/releases). Extract the archive.
 2. Press the **WIN** key and then **R**.
 3. Add inside the run textbar %APPDATA%\mIRC and press enter.
@@ -16,13 +16,20 @@
 ### Write out current song to yourself (Debug)   
 ```//echo -a $dll(spoton.dll,announce,0)```  
 
-### Response from announce
+### Response from announce.
 ```
 0 = Spotify is not running.  
 1 = Spotify is paused.  
 2 = Spotify is playing Advertisement.  
 Artist - Title = Spotify is running.  
 ```  
+
+### Execute play/pause and next and previous. 
+```
+/dll spoton.dll pause - Pauses or play the current track.  
+/dll spoton.dll next - Play next track.  
+/dll spoton.dll prev - Play previous track.  
+```
 
 ### A script to make a Now Playing with Spoton
 Please look so spoton alias **snp** is not triggered by other scripts. 
