@@ -1,3 +1,11 @@
+### This dll-file have been tested on:  
+Windows 7 x64  
+Windows 10 x64  
+
+If you have tested this dll-file on any other version please write it inside Discussion.   
+
+## Installation Steps
+
 ### First Step
 1. You need to install **Microsoft Visual C++ Redistributable 2019** to use Spoton.
 
@@ -12,6 +20,9 @@
 2. If you don't have mIRC open. Please open it now.
 3. Write and run following code in mIRC: //noop $sfile($mircdir)
 4. Copy spoton.dll and paste inside the opened folder. Now you can use Spoton.
+
+
+## How to use SpotOn
 
 ### Write out current song to yourself (Debug)   
 ```//echo -a $dll(spoton.dll,announce,0)```  
