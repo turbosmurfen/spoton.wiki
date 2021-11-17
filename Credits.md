@@ -1,1 +1,0 @@
-I have learned more about making mIRC reading and writing for DLL-file from [wikichip](https://en.wikichip.org/wiki/mirc/dynamic-link_library)
