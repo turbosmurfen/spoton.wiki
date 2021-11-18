@@ -25,19 +25,20 @@ If you have tested this dll-file on any other version please write it inside Dis
 ## How to use SpotOn
 
 ### Write out current song to yourself (Debug)   
-```//echo -a $dll(spoton.dll,announce,0)```  
+```//echo -a $dll(spoton.dll,song,0)```  
 
-### Response from announce.
+### Response from status.
 ```
-0 = Spotify is not running.  
-1 = Spotify is paused.  
-2 = Spotify is playing Advertisement.  
-Artist - Title = Spotify is running.  
-```  
+0 = Spotify is not running.
+1 = Spotify is paused.
+2 = Spotify is playing Advertisement.
+3 = Spotify is playing a track.
+```
 
 ### Execute play/pause and next and previous. 
 ```
-/dll spoton.dll pause - Pauses or play the current track.  
+/dll spoton.dll play - Plays the current track.
+/dll spoton.dll pause - Pauses current track.
 /dll spoton.dll next - Play next track.  
 /dll spoton.dll prev - Play previous track.  
 ```
@@ -49,12 +50,15 @@ To add this script to mIRC. Click on **Scripts Editor** or **ALT + R**, Select R
 Copy the code below and paste inside the new Script file and save. Now you can use /snp in any channel or private messages.  
 ```mirc
 alias snp {
-  var %np $dll(spoton.dll,announce,0)
-  if (%np == 0) echo -a Spotify is not running.
-  else if (%np == 1) echo -a Spotify is paused.
-  else if (%np == 2) echo -a Spotify is playing Advertisement.
-  else {
-    say Spotify » %np
+    if ($dll(spoton.dll,status,0) == 3) {
+     say Spotify » $dll(spoton.dll,song,0)
+   }
   }
 }
 ```
+
+### Since SpotOn version 1.0.7. I have been coding on an addon for mIRC.  
+
+Use the script named spoton.mrc. Paste this script in the same folder as spoton.dll.  
+You only need to write /load -rs spoton.mrc inside mIRC.  
+If you don't want to use the addon (maybe crap). Then simple write /unload spoton.mrc and it will be removed.  
