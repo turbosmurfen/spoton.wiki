@@ -53,7 +53,6 @@ alias snp {
     if ($dll(spoton.dll,status,0) == 3) {
      say Spotify » $dll(spoton.dll,song,0)
    }
-  }
 }
 ```
 
