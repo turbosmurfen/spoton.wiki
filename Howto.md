@@ -62,6 +62,6 @@ alias snp {
 
 ### Since SpotOn version 1.0.7. I have been coding on an addon for mIRC.  
 
-Use the script named spoton.mrc. Paste this script in the same folder as spoton.dll.  
-You only need to write /load -rs spoton.mrc inside mIRC.  
-If you don't want to use the addon (maybe crap). Then simple write /unload spoton.mrc and it will be removed.  
+To download always the latest version of this addon please go to [spoton.mrc](https://github.com/turbosmurfen/spoton/blob/main/spoton.mrc)  
+How to load this script use: `/load -rs spoton.mrc`  
+How to remove this script use: `/unload spoton.mrc`  
