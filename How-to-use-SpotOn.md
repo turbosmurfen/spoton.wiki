@@ -38,6 +38,7 @@ If you have tested this dll-file on any other version please write it inside Dis
 ### Execute play/pause and next and previous. 
 ```
 /dll spoton.dll play - Plays the current track.
+/dll spoton.dll rplay - Replay current track.
 /dll spoton.dll pause - Pauses current track.
 /dll spoton.dll next - Play next track.  
 /dll spoton.dll prev - Play previous track.  
