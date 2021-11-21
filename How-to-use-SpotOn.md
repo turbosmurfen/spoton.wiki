@@ -1,8 +1,7 @@
-### This dll-file have been tested on:  
-Windows 7 x64  
-Windows 10 x64  
+### This dll-file have been tested on x and works:  
+Windows 7, 10, 11 x64
 
-If you have tested this dll-file on any other version please write it inside Discussion.   
+If you have tested this dll-file on any other device please write it inside Discussion.   
 
 ## Installation Steps
 
@@ -15,7 +14,7 @@ If you have tested this dll-file on any other version please write it inside Dis
 3. Add inside the run textbar %APPDATA%\mIRC and press enter.
 4. Copy spoton.dll and paste inside this folder. Now you can use Spoton.
 
-### Add Spoton to mIRC for Windows 8, 8.1, 10
+### Add Spoton to mIRC for Windows 8, 8.1, 10, 11
 1. First download spoton from [Releases](https://github.com/turbosmurfen/spoton/releases). Extract the archive.
 2. If you don't have mIRC open. Please open it now.
 3. Write and run following code in mIRC: //noop $sfile($mircdir)
