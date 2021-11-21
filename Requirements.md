@@ -1,0 +1,1 @@
+Supported OS: Windows Vista, 7, 8.1, 10, and 11
