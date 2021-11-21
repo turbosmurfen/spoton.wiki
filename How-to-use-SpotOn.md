@@ -6,7 +6,7 @@ If you have tested this dll-file on any other device please write it inside Disc
 ## Installation Steps
 
 ### First Step
-1. You need to install **Microsoft Visual C++ Redistributable 2019** to use Spoton.
+1. You need to have **Microsoft Visual C++ Redistributable 2019** installed to use Spoton.
 
 ### Add Spoton to mIRC for XP, Windows vista, 7
 1. First download spoton from [Releases](https://github.com/turbosmurfen/spoton/releases). Extract the archive.
