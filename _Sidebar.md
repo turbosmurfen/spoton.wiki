@@ -1,0 +1,18 @@
+**Wiki**
+
+* [Home](https://github.com/turbosmurfen/spoton/wiki)   
+
+**How to use the program**
+
+* [Installation](https://github.com/turbosmurfen/spoton/wiki/Installation)
+  * [Usage](https://github.com/turbosmurfen/spoton/wiki/Usage)
+  * [mIRC Addon Lite](https://github.com/turbosmurfen/spoton/wiki/Addon-Lite) 
+  * [mIRC Addon Beta](https://github.com/turbosmurfen/spoton/wiki/Spoton-mIRC-Addon-in-Beta) 
+
+**System Requirements**
+
+* [Requirements](https://github.com/turbosmurfen/spoton/wiki/Requirements)
+
+**Credits and Licenses**
+
+* [Credits and Licenses](https://github.com/turbosmurfen/spoton/wiki/Licenses-&-Credits)
