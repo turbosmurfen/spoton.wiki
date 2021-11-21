@@ -1,7 +1,3 @@
-### First Step
-Current versions of the Visual C++ Redistributable for Visual Studio 2015-2022 only support: Windows Vista, 7, 8.1, 10, and 11.  
-So you need to install [Visual C++ Redistributable 2015-2022 x86/32bit](https://aka.ms/vs/17/release/vc_redist.x86.exe), If you don't have it installed already.
-
 ### Add Spoton to mIRC for Windows vista, 7
 1. First download spoton from [Releases](https://github.com/turbosmurfen/spoton/releases). Extract the archive.
 2. Press the **WIN** key and then **R**.
