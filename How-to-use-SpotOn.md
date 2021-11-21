@@ -12,7 +12,7 @@ So you need to install [Visual C++ Redistributable 2015-2022 x86/32bit](https://
 ### Add Spoton to mIRC for Windows vista, 7
 1. First download spoton from [Releases](https://github.com/turbosmurfen/spoton/releases). Extract the archive.
 2. Press the **WIN** key and then **R**.
-3. Add inside the run textbar %APPDATA%\mIRC and press enter.
+3. Add inside the run textbar `%APPDATA%\mIRC` and press enter.
 4. Copy spoton.dll and paste inside this folder. Now you can use Spoton.
 
 ### Add Spoton to mIRC for Windows 8.1, 10, 11
