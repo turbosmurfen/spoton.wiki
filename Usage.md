@@ -1,7 +1,7 @@
 ### Write out current song to yourself (Debug)   
-```//echo -a $dll(spoton.dll,song,0)```  
+```//echo -a $dll(spoton.dll,song,)```  
 
-### Response from status.
+### Response from status. `$dll(spoton.dll,status,)`
 ```
 0 = Spotify is not running.
 1 = Spotify is paused.
@@ -9,11 +9,14 @@
 3 = Spotify is playing a track.
 ```
 
-### Execute play/pause and next and previous. 
+### Execute Media Controls in Spotify. 
 ```
-/dll spoton.dll play - Plays the current track.
-/dll spoton.dll rplay - Replay current track.
-/dll spoton.dll pause - Pauses current track.
-/dll spoton.dll next - Play next track.  
-/dll spoton.dll prev - Play previous track.  
+/dll spoton.dll control play - Plays the current track.
+/dll spoton.dll control rplay - Replay current track.
+/dll spoton.dll control pause - Pauses current track.
+/dll spoton.dll control next - Play next track.  
+/dll spoton.dll control prev - Play previous track.  
+/dll spoton.dll control volup - Increase the volume.
+/dll spoton.dll control voldown - Decrease the volume.
+/dll spoton.dll control volmute - Mute or Unmute the sound. 
 ```
