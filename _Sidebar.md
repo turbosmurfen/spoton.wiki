@@ -1,6 +1,7 @@
 **Wiki**
 
-* [Home](https://github.com/turbosmurfen/spoton/wiki)   
+* [Home](https://github.com/turbosmurfen/spoton/wiki)  
+* [Errors](https://github.com/turbosmurfen/spoton/wiki/errors)  
 
 **How to use the program**
 
