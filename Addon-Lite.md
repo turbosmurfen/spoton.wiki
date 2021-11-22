@@ -5,12 +5,12 @@ To add this script to mIRC. Click on **Scripts Editor** or **ALT + R**, Select R
 Copy the code below and paste inside the new Script file and save. Now you can use /snp in any channel or private messages.  
 ```mirc
 alias snp {
-  var %status $dll(spoton.dll,status,0)
+  var %status $dll(spoton.dll,status,)
   if (%status == 0) echo -a Spotify is not running.
   else if (%status == 1) echo -a Spotify is paused.
   else if (%status == 2) echo -a Spotify is playing Advertisement.
   else {
-    say Spotify » $dll(spoton.dll,song,0)
+    say Spotify » $dll(spoton.dll,song,)
   }
 }
 ```
