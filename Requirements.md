@@ -1,5 +1,5 @@
 You need to install [Visual C++ Redistributable 2015-2022 x86/32bit](https://aka.ms/vs/17/release/vc_redist.x86.exe), If you don't have it installed already.  
   
-Supported OS: Windows Vista, 7, 8.1, 10, and 11.
+Supported OS: Windows Vista, 7, 8.1, 10, and 11.  
 Tested OS: Windows 7, 10, 11    
 Space: 16 KB.  
