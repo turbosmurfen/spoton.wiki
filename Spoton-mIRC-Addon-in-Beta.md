@@ -7,7 +7,7 @@ Copy this code [spoton.mrc](https://raw.githubusercontent.com/turbosmurfen/spoto
 Paste this into **Script Editor** or **ALT + R**. Save as spoton.mrc.  
 
 ### Uninstallation
-If you saved the script as spoton.mrc, simple use: `/unload spoton.mrc`  
+If you saved the script as spoton.mrc, simple use: `/unload -rs spoton.mrc`  
 
 
 ### Some Images
