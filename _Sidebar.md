@@ -6,7 +6,6 @@
 **How to use the program**
 
 * [Installation New](https://github.com/turbosmurfen/spoton/wiki/Installation)
-* [Installation Old](https://github.com/turbosmurfen/spoton/wiki/How-to-use-SpotOn)
   * [Usage](https://github.com/turbosmurfen/spoton/wiki/Usage)
   * [mIRC Addon Lite](https://github.com/turbosmurfen/spoton/wiki/Addon-Lite) 
   * [mIRC Addon Beta](https://github.com/turbosmurfen/spoton/wiki/Spoton-mIRC-Addon-in-Beta) 
