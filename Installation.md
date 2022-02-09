@@ -30,6 +30,11 @@ So you need to install [Visual C++ Redistributable 2015-2022 x86/32bit](https://
 ### Write out current song to yourself (Debug)   
 ```//echo -a $dll(spoton.dll,song,)```  
 
+### Write out the version of the DLL-File. `$dll(spoton.dll,version,)`
+```
+x.x.x - DLL-File version
+```
+
 ### Response from status. `$dll(spoton.dll,status,)`
 ```
 0 = Spotify is not running.
