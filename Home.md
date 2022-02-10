@@ -4,4 +4,4 @@
 <h2>Welcome to Spoton Wiki</h2> 
 
 The links on right could show you information that you are maybe looking for.  
-If you want install steps and all information click [Here](https://github.com/turbosmurfen/spoton/wiki/Installation)  
+If you want install steps and all information click [Here](https://github.com/turbosmurfen/spoton/wiki/Installation) or on <b>Installation New</b>
