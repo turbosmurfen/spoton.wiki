@@ -1,2 +1,7 @@
-Welcome to SpotOn Wiki. Click on the different links at right to show information.  
+<p align="center">
+  <img width="120" height="120" src="https://github.com/turbosmurfen/spoton/blob/main/img/spoton_logo.png">
+</p>
+<h2>Welcome to Spoton Wiki</h2> 
+
+The links on right could show you information that you are maybe looking for.  
 If you want install steps and all information click [Here](https://github.com/turbosmurfen/spoton/wiki/Installation)  
