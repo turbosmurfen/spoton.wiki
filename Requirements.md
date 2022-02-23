@@ -4,6 +4,6 @@ Supported OS: Windows Vista, 7, 8.1, 10, and 11.
 Tested OS: Windows 7, 10, 11  
   
 Tested mIRC version: 7.64 - 7.67  
-Tested Spotify Version: 1.1.51 - 1.1.77  
+Tested Spotify Version: 1.1.51 - 1.1.79  
   
 Space: 16.4 KB.  
