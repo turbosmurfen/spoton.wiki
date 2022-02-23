@@ -1,7 +1,6 @@
-### This DLL-file have been tested on x and works:  
-Windows 7, 10, 11 x64
-
-If you have tested this dll-file on any other device please write it inside Discussion.   
+Tested mIRC version: 7.64 - 7.67  
+Tested Spotify Version: 1.1.51 - 1.1.79  
+Tested OS: Windows 7, 10, 11    
 
 ### Supported OS  
 Windows vista, 7, 8.1, 10, 11  
