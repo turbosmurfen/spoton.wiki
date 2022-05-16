@@ -1,4 +1,11 @@
-[Requirements](https://github.com/turbosmurfen/spoton/wiki/Requirements)  
+### Requeirments
+Supported OS: Windows Vista, 7, 8.1, 10, and 11.
+Tested OS: Windows 7, 10, 11
+
+Tested mIRC version: 7.61 - 7.68
+Tested Spotify Version: 1.1.51 - 1.1.81
+
+Space: 16.4 KB. 
 
 ## Installation Steps  
 
@@ -23,12 +30,12 @@ You need to install [Visual C++ Redistributable 2015-2022 x86/32bit](https://aka
 ### Write out current song to yourself (Debug)   
 ```//echo -a $dll(spoton.dll,song,)```  
 
-### Write out the version of the DLL-File. `$dll(spoton.dll,version,)`
+### Write out the version of the DLL-File. **$dll(spoton.dll,version,)**
 ```
 x.x.x - DLL-File version
 ```
 
-### Response from status. `$dll(spoton.dll,status,)`
+### Response from status. **$dll(spoton.dll,status,)**
 ```
 0 = Spotify is not running.
 1 = Spotify is paused.
@@ -56,12 +63,10 @@ Copy the code below and paste inside the new Script file and save. Now you can u
 ```mirc
 alias snp {
   var %status $dll(spoton.dll,status,)
-  if (%status == 0) echo -a Spotify is not running.
   else if (%status == 1) echo -a Spotify is paused.
   else if (%status == 2) echo -a Spotify is playing Advertisement.
-  else {
-    say Spotify » $dll(spoton.dll,song,)
-  }
+  else if (%status == 3) say Spotify » $dll(spoton.dll,song,)
+  else echo -a Spotify is not running.
 }
 ```
 
