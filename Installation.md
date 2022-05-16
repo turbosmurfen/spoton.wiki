@@ -63,13 +63,9 @@ Copy the code below and paste inside the new Script file and save. Now you can u
 ```mirc
 alias snp {
   var %status $dll(spoton.dll,status,)
-  else if (%status == 1) echo -a Spotify is paused.
-  else if (%status == 2) echo -a Spotify is playing Advertisement.
-  else if (%status == 3) say Spotify » $dll(spoton.dll,song,)
+  if (%status == 1) echo -a Spotify is paused.
+  elseif (%status == 2) echo -a Spotify is playing Advertisement.
+  elseif (%status == 3) say Spotify » $dll(spoton.dll,song,)
   else echo -a Spotify is not running.
 }
 ```
-
-### Since SpotOn version 1.1.0 I have been coding on an addon for mIRC.  
-
-[Download & Installation](https://github.com/turbosmurfen/spoton/wiki/Spoton-mIRC-Addon-in-Beta) 
