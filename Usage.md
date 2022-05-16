@@ -8,7 +8,6 @@ x.x.x - DLL-File version
 
 ### Response from status. `$dll(spoton.dll,status,)`
 ```
-0 = Spotify is not running.
 1 = Spotify is paused.
 2 = Spotify is playing Advertisement.
 3 = Spotify is playing a track.
