@@ -6,4 +6,4 @@ Tested OS: Windows 7, 10, 11
 Tested mIRC version: 7.61 - 7.68  
 Tested Spotify Version: 1.1.51 - 1.1.85  
   
-Space: 16.4 KB.  
+Harddrive Space: 16,0 KB. 
