@@ -1,7 +1,5 @@
 ### Most common errors.  
 
-## If you get the error below:
-
 **If you get this error: "$dll: unable to open 'C:\Users\USERNAME\AppData\Roaming\mIRC\spoton.dll"**  
 You need to install [Visual C++ Redistributable 2015-2022 x86/32bit](https://aka.ms/vs/17/release/vc_redist.x86.exe)    
 
