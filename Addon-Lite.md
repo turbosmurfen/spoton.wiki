@@ -6,11 +6,9 @@ Copy the code below and paste inside the new Script file and save. Now you can u
 ```mirc
 alias snp {
   var %status $dll(spoton.dll,status,)
-  if (%status == 0) echo -a Spotify is not running.
-  else if (%status == 1) echo -a Spotify is paused.
-  else if (%status == 2) echo -a Spotify is playing Advertisement.
-  else {
-    say Spotify » $dll(spoton.dll,song,)
-  }
+  if (%status == 1) echo -a Spotify is paused.
+  elseif (%status == 2) echo -a Spotify is playing Advertisement.
+  elseif (%status == 3) say Spotify » $dll(spoton.dll,song,)
+  else echo -a Spotify is not running.
 }
 ```
