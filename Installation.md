@@ -1,4 +1,4 @@
-### Requeirements
+### Requirements
 Supported OS: Windows Vista, 7, 8.1, 10, and 11.
 Tested OS: Windows 7, 10, 11
 
