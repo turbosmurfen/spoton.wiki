@@ -1,6 +1,6 @@
 ## Credits
 I have learned more about making mIRC reading and writing for DLL-file from [wikichip](https://en.wikichip.org/wiki/mirc/dynamic-link_library)  
-Thanks to [Westor](https://github.com/westor7) for helping me out with fixing vulnerables and other things in the mIRC Addon for Spoton.
+Thanks to [Westor](https://github.com/westor7) for helping me out with fixing vulnerables and other things in the mIRC Beta Addon for Spoton.
 
 ## Licenses
 
@@ -19,4 +19,7 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+
+Code can be found here: 
+https://github.com/marcuslonnberg/G930-Spotify-Controller
 ```
