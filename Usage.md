@@ -5,6 +5,11 @@
 ```
 x.x.x - DLL-File version
 ```
+  
+### Write out the creator of Spoton. `$dll(spoton.dll,creator,)`  
+```
+x - Made by  
+```  
 
 ### Response from status. `$dll(spoton.dll,status,)`
 ```
