@@ -10,7 +10,7 @@ HDD/SSD Space: 17,0 KB.
 ## Installation Steps  
 
 ### First Step
-If you don't have "Visual C++ Redistributable 2015-2022 x86/32bit" installed. You need to install that.    
+If you don't have **Visual C++ Redistributable 2015-2022 x86/32bit** installed. You need to install that.    
 Download link: [Visual C++ Redistributable 2015-2022 x86/32bit](https://aka.ms/vs/17/release/vc_redist.x86.exe)  
 
 ### Add Spoton to mIRC for Windows vista, 7
